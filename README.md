@@ -28,7 +28,7 @@ Interested in understanding how complex systems work, how intelligence emerges a
 
 ## Software & Automation
 
-Independent software projects focused on practical problem-solving, process automation and workflow optimisation.
+Software development focused on practical problem-solving, process automation and workflow optimisation.
 
 <a href="https://github.com/Minimalniemini/PD_Uploader-3.1"><img src="assets/pd.svg" width="48%" alt="PD Uploader 3.1 — Automated image uploads and workflow management"></a>&nbsp;<a href="https://github.com/Minimalniemini/Control_Room_Uploader_v2"><img src="assets/control.svg" width="48%" alt="Control Room Uploader v2 — Automation of repetitive upload processes"></a>
 
